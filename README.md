@@ -4,4 +4,21 @@ Agent pembuat website profesional untuk Mistral Studio. Agent ini menghasilkan s
 
 ## Development
 
-Project menggunakan Python, uv, dan Mistral Agents SDK.
+Prasyarat: Python 3.12, uv, dan Mistral CLI.
+
+```bash
+uv sync --frozen
+uv run python -m unittest discover -s tests -v
+```
+
+## Deploy ke Mistral Studio
+
+Pastikan repository sudah terhubung ke GitHub connector di Mistral Studio dan akun memiliki akses Workflows serta managed deployment.
+
+```bash
+git push
+mistral agents deploy
+mistral agents chat alim-ai-builder
+```
+
+Agent tidak memakai connector, secret, schedule, atau trigger.

@@ -1,0 +1,8 @@
+[project]
+name = "alim-ai-builder"
+version = "0.1.0"
+description = "Alim AI Builder agent for Mistral Studio"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.2.1,<1.3",
+]
